@@ -17,8 +17,6 @@ The implementation combines:
 
 The project uses the **NIST P-256 elliptic curve**.
 
----
-
 ## 2. Project Objectives
 
 The main objectives are to:
@@ -32,8 +30,6 @@ The main objectives are to:
 7. Decrypt received files and verify their signatures.
 8. Demonstrate secure bidirectional communication.
 9. Simulate attacks and verify that invalid messages are rejected.
-
----
 
 ## 3. Technologies and Requirements
 
@@ -57,8 +53,6 @@ The main objectives are to:
 | Padding | PKCS#7 |
 | Data encoding | Base64 |
 | Package format | JSON |
-
----
 
 ## 4. Project Structure
 
@@ -108,8 +102,6 @@ mini_projet_ecc/
 
 **Note:** The structure above describes the expected organization. Some generated files may appear only after executing the corresponding scripts.
 
----
-
 ## 5. Installation
 
 ### 5.1. Create a virtual environment
@@ -153,9 +145,6 @@ The `requirements.txt` file should contain:
 ```text
 pycryptodome
 ```
-
----
-
 ## 6. Execution Guide
 
 **Important:** Run the commands from the root project directory unless otherwise specified.
